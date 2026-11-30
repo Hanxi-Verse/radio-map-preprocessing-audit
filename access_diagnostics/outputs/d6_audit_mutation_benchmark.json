@@ -1,0 +1,474 @@
+{
+  "summary": {
+    "total_cases": 20,
+    "clean_cases": 4,
+    "injected_bug_cases": 16,
+    "TP": 16,
+    "FN": 0,
+    "TN": 4,
+    "FP": 0,
+    "detection_rate_tpr": 1.0,
+    "false_alarm_rate_fpr": 0.0
+  },
+  "cases": [
+    {
+      "case_id": "clean_01_unit_linear_edt_pe",
+      "category": "clean",
+      "expected_flag": false,
+      "detected": false,
+      "outcome": "TN",
+      "description": "Valid 3-ch unit [B, T, d/362] with PE-grounded shallow hybrid",
+      "flags": [],
+      "warnings": [],
+      "flagged": false,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7697
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.0,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "clean_02_unit_logdist_pe",
+      "category": "clean",
+      "expected_flag": false,
+      "detected": false,
+      "outcome": "TN",
+      "description": "Valid 3-ch unit [B, T, log(1+d)/log(1+362)] log-distance channel",
+      "flags": [],
+      "warnings": [],
+      "flagged": false,
+      "peak_ratio": 1.046,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.9557
+      ],
+      "min_radial_corr": 0.9364,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "clean_03_icassp_fspl_5p9ghz_3ch",
+      "category": "clean",
+      "expected_flag": false,
+      "detected": false,
+      "outcome": "TN",
+      "description": "Valid 3-ch ICASSP-style 5.9 GHz FSPL prior channel + full-RF CNN",
+      "flags": [],
+      "warnings": [],
+      "flagged": false,
+      "peak_ratio": 1.047,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.9556
+      ],
+      "min_radial_corr": 0.932,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": null,
+      "encoder_rf_px": 350
+    },
+    {
+      "case_id": "clean_04_canonical_2ch_radiownet",
+      "category": "clean",
+      "expected_flag": false,
+      "detected": false,
+      "outcome": "TN",
+      "description": "Valid canonical 2-ch [B, T] upstream RadioWNet (RF=350 px)",
+      "flags": [],
+      "warnings": [],
+      "flagged": false,
+      "peak_ratio": 1.0,
+      "channel_max": [
+        1.0,
+        1.0
+      ],
+      "min_radial_corr": null,
+      "max_tx_min_err": null,
+      "max_analytic_err": null,
+      "encoder_rf_px": 350
+    },
+    {
+      "case_id": "bug_01_tx_independent_edt_ramp",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Audited bug: SciPy EDT on 1.0 - T_u8 (Tx-independent corner ramp)",
+      "flags": [
+        "C1_TX_INDEPENDENT_DISTANCE"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.002,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.9982
+      ],
+      "min_radial_corr": -0.6547,
+      "max_tx_min_err": 0.67736,
+      "max_analytic_err": 0.68012,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_02_all_zero_ungrounded_attn",
+      "category": "grounding",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "All-zero distance channel paired with shallow PE-free Transformer",
+      "flags": [
+        "C4_UNGROUNDED_ATTENTION"
+      ],
+      "warnings": [
+        "C1_ALL_ZERO_DISTANCE"
+      ],
+      "flagged": true,
+      "peak_ratio": 1.0,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "min_radial_corr": null,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.76965,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_03_axis_transpose_distance",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Row/column axis transpose in distance channel (d.T)",
+      "flags": [
+        "C1_NON_MONOTONIC_OR_INVERTED_GEOMETRY",
+        "C1_TX_ZERO_SEED_MISALIGNED"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7697
+      ],
+      "min_radial_corr": -0.7005,
+      "max_tx_min_err": 0.54303,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_04_tx_shift_1px",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "1-pixel off-by-one Tx coordinate shift in EDT seed",
+      "flags": [
+        "C1_ANALYTIC_EDT_MISMATCH",
+        "C1_TX_ZERO_SEED_MISALIGNED"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.303,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7677
+      ],
+      "min_radial_corr": 0.9998,
+      "max_tx_min_err": 0.00276,
+      "max_analytic_err": 0.00276,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_05_tx_shift_5px_radial",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "5-pixel Tx offset under general radial-monotonic check (even without exact formula)",
+      "flags": [
+        "C1_TX_ZERO_SEED_MISALIGNED"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.316,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7601
+      ],
+      "min_radial_corr": 0.996,
+      "max_tx_min_err": 0.01381,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_06_wrong_norm_const_256",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Wrong distance normalization denominator (W=256 instead of 362)",
+      "flags": [
+        "C1_ANALYTIC_EDT_MISMATCH",
+        "C1_DISTANCE_NORM_OUT_OF_RANGE"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.088,
+      "channel_max": [
+        1.0,
+        1.0,
+        1.0883
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.31868,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_07_inverted_distance_polarity",
+      "category": "geometry",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Inverted distance polarity (1 - d_cor; peaks at Tx instead of 0)",
+      "flags": [
+        "C1_NON_MONOTONIC_OR_INVERTED_GEOMETRY",
+        "C1_TX_ZERO_SEED_MISALIGNED"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.0,
+      "channel_max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min_radial_corr": -1.0,
+      "max_tx_min_err": 0.76965,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_08_channel_swap_building_dist",
+      "category": "channel_order",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Swapped building (ch 0) and distance (ch 2) channels",
+      "flags": [
+        "C1_TX_INDEPENDENT_DISTANCE"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        0.7697,
+        1.0,
+        1.0
+      ],
+      "min_radial_corr": -0.1899,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_09_channel_swap_tx_dist",
+      "category": "channel_order",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Swapped Tx (ch 1) and distance (ch 2) channels",
+      "flags": [
+        "C1_INVALID_TX_MASK"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        1.0,
+        0.7697,
+        1.0
+      ],
+      "min_radial_corr": null,
+      "max_tx_min_err": null,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_10_uint8_underflow_mask",
+      "category": "dtype_overflow",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Unsigned uint8 arithmetic underflow (uint8(1) - B_u8 wraps to 2)",
+      "flags": [
+        "C2_MASK_EXCEEDS_UNIT_BOUND"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 2.599,
+      "channel_max": [
+        2.0,
+        1.0,
+        0.7697
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.0,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_11_byte_scale_imbalance",
+      "category": "scale",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Mixed byte [0,255] masks with unit [0,1] distance (255x disparity)",
+      "flags": [
+        "C2_CROSS_CHANNEL_SCALE_DISPARITY",
+        "C2_UNNORMALIZED_BYTE_INPUT"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 331.318,
+      "channel_max": [
+        255.0,
+        255.0,
+        0.7697
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.0,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_12_byte_scale_all_balanced",
+      "category": "scale",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "All 3 channels unnormalized [0,255] relative to unit [0,1] target",
+      "flags": [
+        "C2_UNNORMALIZED_BYTE_INPUT"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        255.0,
+        255.0,
+        196.2616
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_13_byte_scale_2ch_radiownet",
+      "category": "scale",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Unnormalized [0,255] inputs to canonical 2-ch RadioWNet (dead-ReLU risk)",
+      "flags": [
+        "C2_UNNORMALIZED_BYTE_INPUT"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.0,
+      "channel_max": [
+        255.0,
+        255.0
+      ],
+      "min_radial_corr": null,
+      "max_tx_min_err": null,
+      "max_analytic_err": null,
+      "encoder_rf_px": 350
+    },
+    {
+      "case_id": "bug_14_log_zero_nan_at_tx",
+      "category": "numerical",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "NaN/Inf at Tx pixel from log(d) FSPL without minimum distance clamp",
+      "flags": [
+        "C1_NONFINITE_INPUT",
+        "C2_NEGATIVE_MASK_OR_OVERFLOW",
+        "C2_UNNORMALIZED_BYTE_INPUT"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 5.892,
+      "channel_max": [
+        1.0,
+        1.0,
+        5.8916
+      ],
+      "min_radial_corr": null,
+      "max_tx_min_err": null,
+      "max_analytic_err": null,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_15_target_raw_255",
+      "category": "target",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Unnormalized [0,255] supervision target (breaks 80 dB metric calibration)",
+      "flags": [
+        "C3_TARGET_OUT_OF_UNIT_RANGE"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7697
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.0,
+      "encoder_rf_px": 46
+    },
+    {
+      "case_id": "bug_16_target_unclamped_negative",
+      "category": "target",
+      "expected_flag": true,
+      "detected": true,
+      "outcome": "TP",
+      "description": "Target threshold subtraction without max(g, 0.2) floor clamp (negative values)",
+      "flags": [
+        "C3_TARGET_OUT_OF_UNIT_RANGE"
+      ],
+      "warnings": [],
+      "flagged": true,
+      "peak_ratio": 1.299,
+      "channel_max": [
+        1.0,
+        1.0,
+        0.7697
+      ],
+      "min_radial_corr": 1.0,
+      "max_tx_min_err": 0.0,
+      "max_analytic_err": 0.0,
+      "encoder_rf_px": 46
+    }
+  ]
+}

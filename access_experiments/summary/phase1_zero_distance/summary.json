@@ -1,0 +1,27 @@
+{
+  "factorial_effects": [],
+  "regularizer_effects": [],
+  "results_root": "access_experiments/results/phase1_zero_distance",
+  "run_count": 3,
+  "sign_convention": "delta = second condition minus first condition; negative delta means lower RMSE",
+  "summary": [
+    {
+      "cell": "unit_zero",
+      "lambda": 0.0,
+      "n": 3,
+      "preprocess": "unit_zero",
+      "regularizer": "none",
+      "study": "factorial",
+      "test_mae_mean": 4.464553904934764,
+      "test_mae_std": 0.035394360040656374,
+      "test_rmse_ci95_high": 6.779519188996374,
+      "test_rmse_ci95_low": 6.720766185079904,
+      "test_rmse_mean": 6.750142687038139,
+      "test_rmse_std": 0.011825633425894162,
+      "test_weighted_regularizer_to_mse_mean": 0.0,
+      "test_weighted_regularizer_to_mse_std": 0.0,
+      "val_rmse_mean": 6.533255495596684,
+      "val_rmse_std": 0.016638112960888293
+    }
+  ]
+}

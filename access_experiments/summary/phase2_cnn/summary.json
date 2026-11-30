@@ -1,0 +1,138 @@
+{
+  "contract_sha256": "95588e8e5f63569e40cfcceb38466c7eade4d261157e0c70fe37be340ac04312",
+  "note": "Stages/backbones/cells remain separate; no test-based choice between firstU and secondU. Time per invocation is not total training time.",
+  "paired_distance": {
+    "correct_minus_zero_mae": {
+      "ci95_high": -1.9763044835889858,
+      "ci95_low": -2.1559604251277493,
+      "mean": -2.0661324543583675,
+      "n": 3,
+      "std": 0.03616062440725231
+    },
+    "correct_minus_zero_rmse": {
+      "ci95_high": -2.780986172871966,
+      "ci95_low": -2.9195868058136663,
+      "mean": -2.850286489342816,
+      "n": 3,
+      "std": 0.02789713152532096
+    }
+  },
+  "paired_note": "Negative delta is lower error; n=3 seed-paired t intervals, unadjusted for multiple comparisons; not an isolated attention/capacity effect.",
+  "primary_stage": "single",
+  "runs": [
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 34,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 42,
+      "stage": "single",
+      "test_mae_db": 4.873311676641907,
+      "test_rmse_db": 7.370463455679535,
+      "val_rmse_db": 7.350910937113658
+    },
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 43,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 123,
+      "stage": "single",
+      "test_mae_db": 4.852399416644164,
+      "test_rmse_db": 7.4000003586106935,
+      "val_rmse_db": 7.3682823448197325
+    },
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 48,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 3407,
+      "stage": "single",
+      "test_mae_db": 4.884017448714285,
+      "test_rmse_db": 7.380889823130679,
+      "val_rmse_db": 7.366138349664725
+    },
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 7,
+      "cell": "unit_correct",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 42,
+      "stage": "single",
+      "test_mae_db": 2.765425117810567,
+      "test_rmse_db": 4.547392247924542,
+      "val_rmse_db": 4.567681698705893
+    },
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 4,
+      "cell": "unit_correct",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 123,
+      "stage": "single",
+      "test_mae_db": 2.8069521102038295,
+      "test_rmse_db": 4.521181541428246,
+      "val_rmse_db": 4.556468707619021
+    },
+    {
+      "backbone": "cnn_identity",
+      "best_epoch": 4,
+      "cell": "unit_correct",
+      "epochs": 50,
+      "input_channels": 3,
+      "parameters_total": 5895617,
+      "parameters_trainable": 5895617,
+      "primary": true,
+      "seed": 3407,
+      "stage": "single",
+      "test_mae_db": 2.8389539509108572,
+      "test_rmse_db": 4.531920380039672,
+      "val_rmse_db": 4.554187836290992
+    }
+  ],
+  "summary": [
+    {
+      "backbone": "cnn_identity",
+      "cell": "unit_zero",
+      "mae_mean": 4.869909514000119,
+      "mae_std": 0.016081231948383023,
+      "n": 3,
+      "primary": true,
+      "rmse_mean": 7.383784545806969,
+      "rmse_std": 0.014979710385072254,
+      "stage": "single"
+    },
+    {
+      "backbone": "cnn_identity",
+      "cell": "unit_correct",
+      "mae_mean": 2.8037770596417513,
+      "mae_std": 0.03686709961234264,
+      "n": 3,
+      "primary": true,
+      "rmse_mean": 4.533498056464153,
+      "rmse_std": 0.013176383454272097,
+      "stage": "single"
+    }
+  ]
+}

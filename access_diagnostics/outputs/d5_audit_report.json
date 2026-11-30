@@ -1,0 +1,406 @@
+{
+  "upstream_verified_commit": "36ab70663443af615c37051ce97da14d04925c7a",
+  "upstream_ast_sha256": "18fc94e0a37b16c2931b3ee172ecfc77d02e85df2cad3ede4d7ae018a84dc752",
+  "pipelines": [
+    {
+      "pipeline_id": "TransRadioUNet__byte_buggy",
+      "origin": "Local hybrid pipeline",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "FAIL (TX_INDEPENDENT)",
+        "detail": "Distance field is invariant to Tx relocation (max |d_a - d_b| = 0.00e+00) with nonzero value at Tx (0.7286).",
+        "max_tx_relocation_diff": 0.0,
+        "max_tx_zero_seed_error": 0.7285960912704468,
+        "max_analytic_edt_error": 0.7285960912704468,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "FAIL (SCALE_DISPARITY)",
+        "detail": "Cross-channel peak ratio 255.5x exceeds 10x threshold (maxes=[255.0, 255.0, 0.998]).",
+        "channel_max": [
+          255.0,
+          255.0,
+          0.998155415058136
+        ],
+        "channel_rms": [
+          113.83258745378247,
+          0.99609375,
+          0.5774141494597576
+        ],
+        "peak_scale_ratio": 255.47123839943094,
+        "rms_scale_ratio": 197.1420124710954
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "TransRadioUNet (byte_buggy)",
+        "status": "WARN (INPUT_DEPENDENT_GROUNDING)",
+        "detail": "Shallow encoder RF (46 px < 256 px) with PE-free attention relies on input channel for spatial grounding; vulnerable to silent failure if distance channel is corrupted.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": true,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": true
+      }
+    },
+    {
+      "pipeline_id": "TransRadioUNet__byte_correct",
+      "origin": "Local hybrid pipeline",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "PASS",
+        "detail": "Tx-sensitive (max diff=0.419), zero at Tx (err=0.0e+00), analytic err=3.0e-08.",
+        "max_tx_relocation_diff": 0.4194895029067993,
+        "max_tx_zero_seed_error": 0.0,
+        "max_analytic_edt_error": 2.9797612044468735e-08,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "FAIL (SCALE_DISPARITY)",
+        "detail": "Cross-channel peak ratio 331.3x exceeds 10x threshold (maxes=[255.0, 255.0, 0.77]).",
+        "channel_max": [
+          255.0,
+          255.0,
+          0.7696531414985657
+        ],
+        "channel_rms": [
+          113.83258745378247,
+          0.99609375,
+          0.334756739422676
+        ],
+        "peak_scale_ratio": 331.3180785613349,
+        "rms_scale_ratio": 340.0456930310022
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "TransRadioUNet (byte_correct)",
+        "status": "WARN (INPUT_DEPENDENT_GROUNDING)",
+        "detail": "Shallow encoder RF (46 px < 256 px) with PE-free attention relies on input channel for spatial grounding; vulnerable to silent failure if distance channel is corrupted.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": true,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": true
+      }
+    },
+    {
+      "pipeline_id": "TransRadioUNet__unit_buggy",
+      "origin": "Local hybrid pipeline",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "FAIL (TX_INDEPENDENT)",
+        "detail": "Distance field is invariant to Tx relocation (max |d_a - d_b| = 0.00e+00) with nonzero value at Tx (0.7286).",
+        "max_tx_relocation_diff": 0.0,
+        "max_tx_zero_seed_error": 0.7285960912704468,
+        "max_analytic_edt_error": 0.7285960912704468,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0, 0.998], peak ratio=1.00x).",
+        "channel_max": [
+          1.0,
+          1.0,
+          0.998155415058136
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625,
+          0.5774141494597576
+        ],
+        "peak_scale_ratio": 1.0018479937232585,
+        "rms_scale_ratio": 147.81802226169793
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "TransRadioUNet (unit_buggy)",
+        "status": "WARN (INPUT_DEPENDENT_GROUNDING)",
+        "detail": "Shallow encoder RF (46 px < 256 px) with PE-free attention relies on input channel for spatial grounding; vulnerable to silent failure if distance channel is corrupted.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": true,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": true
+      }
+    },
+    {
+      "pipeline_id": "TransRadioUNet__unit_zero",
+      "origin": "Local hybrid pipeline",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "WARN (ALL_ZERO)",
+        "detail": "Distance channel is identically zero across all tested samples.",
+        "max_tx_relocation_diff": 0.0,
+        "max_tx_zero_seed_error": 0.0,
+        "max_analytic_edt_error": 0.7696531185515502,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0, 0.0], peak ratio=1.00x).",
+        "channel_max": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625,
+          0.0
+        ],
+        "peak_scale_ratio": 1.0,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "TransRadioUNet (unit_zero)",
+        "status": "FAIL (UNGROUNDED_ATTENTION)",
+        "detail": "Shallow encoder RF (46 px < 256 px) paired with PE-free permutation-equivariant self-attention and no explicit spatial coordinate/distance input.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": true,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": false
+      }
+    },
+    {
+      "pipeline_id": "TransRadioUNet__unit_correct",
+      "origin": "Local hybrid pipeline",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "PASS",
+        "detail": "Tx-sensitive (max diff=0.419), zero at Tx (err=0.0e+00), analytic err=3.0e-08.",
+        "max_tx_relocation_diff": 0.4194895029067993,
+        "max_tx_zero_seed_error": 0.0,
+        "max_analytic_edt_error": 2.9797612044468735e-08,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0, 0.77], peak ratio=1.30x).",
+        "channel_max": [
+          1.0,
+          1.0,
+          0.7696531414985657
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625,
+          0.334756739422676
+        ],
+        "peak_scale_ratio": 1.2992865825934703,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "TransRadioUNet (unit_correct)",
+        "status": "WARN (INPUT_DEPENDENT_GROUNDING)",
+        "detail": "Shallow encoder RF (46 px < 256 px) with PE-free attention relies on input channel for spatial grounding; vulnerable to silent failure if distance channel is corrupted.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": true,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": true
+      }
+    },
+    {
+      "pipeline_id": "CNNOnly__unit_zero",
+      "origin": "Local CNN ablation",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "WARN (ALL_ZERO)",
+        "detail": "Distance channel is identically zero across all tested samples.",
+        "max_tx_relocation_diff": 0.0,
+        "max_tx_zero_seed_error": 0.0,
+        "max_analytic_edt_error": 0.7696531185515502,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0, 0.0], peak ratio=1.00x).",
+        "channel_max": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625,
+          0.0
+        ],
+        "peak_scale_ratio": 1.0,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "CNNOnly (unit_zero)",
+        "status": "WARN (SUB_GLOBAL_RF)",
+        "detail": "Pure local CNN encoder RF (46 px < 256 px) cannot observe distant Tx/obstacles without explicit distance.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": false,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": false
+      }
+    },
+    {
+      "pipeline_id": "CNNOnly__unit_correct",
+      "origin": "Local CNN ablation",
+      "channels": 3,
+      "check1_geometry": {
+        "status": "PASS",
+        "detail": "Tx-sensitive (max diff=0.419), zero at Tx (err=0.0e+00), analytic err=3.0e-08.",
+        "max_tx_relocation_diff": 0.4194895029067993,
+        "max_tx_zero_seed_error": 0.0,
+        "max_analytic_edt_error": 2.9797612044468735e-08,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0, 0.77], peak ratio=1.30x).",
+        "channel_max": [
+          1.0,
+          1.0,
+          0.7696531414985657
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625,
+          0.334756739422676
+        ],
+        "peak_scale_ratio": 1.2992865825934703,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "CNNOnly (unit_correct)",
+        "status": "WARN (SUB_GLOBAL_RF)",
+        "detail": "Pure local CNN encoder RF (46 px < 256 px) cannot observe distant Tx/obstacles without explicit distance.",
+        "encoder_rf_px": 46,
+        "bottleneck_stride": 16,
+        "has_global_attention": false,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": true
+      }
+    },
+    {
+      "pipeline_id": "Upstream_RadioWNet__2ch_unit",
+      "origin": "Public upstream RadioUNet (commit 36ab7066, AST SHA 18fc94e0a37b)",
+      "channels": 2,
+      "check1_geometry": {
+        "status": "N/A (2-ch no distance)",
+        "detail": "Canonical 2-channel input omits explicit distance channel.",
+        "max_tx_relocation_diff": null,
+        "max_tx_zero_seed_error": null,
+        "max_analytic_edt_error": null,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "PASS",
+        "detail": "Unit-scaled channels (maxes=[1.0, 1.0], peak ratio=1.00x).",
+        "channel_max": [
+          1.0,
+          1.0
+        ],
+        "channel_rms": [
+          0.4464023037403234,
+          0.00390625
+        ],
+        "peak_scale_ratio": 1.0,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "Upstream RadioWNet (2ch, unit)",
+        "status": "PASS (FULL_RF)",
+        "detail": "Encoder bottleneck RF (350 px) spans grid (256 px); explicit coordinates optional.",
+        "encoder_rf_px": 350,
+        "bottleneck_stride": 64,
+        "has_global_attention": false,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": false
+      }
+    },
+    {
+      "pipeline_id": "Upstream_RadioWNet__2ch_byte",
+      "origin": "Public upstream RadioUNet under byte-scale stress test",
+      "channels": 2,
+      "check1_geometry": {
+        "status": "N/A (2-ch no distance)",
+        "detail": "Canonical 2-channel input omits explicit distance channel.",
+        "max_tx_relocation_diff": null,
+        "max_tx_zero_seed_error": null,
+        "max_analytic_edt_error": null,
+        "grid_diagonal_px": 360.62445840513925
+      },
+      "check2_scale": {
+        "status": "WARN (UNNORMALIZED_BYTE)",
+        "detail": "Input channels are byte-scaled (peak=255.0) relative to unit target [0,1].",
+        "channel_max": [
+          255.0,
+          255.0
+        ],
+        "channel_rms": [
+          113.83258745378247,
+          0.99609375
+        ],
+        "peak_scale_ratio": 1.0,
+        "rms_scale_ratio": 114.2789897575228
+      },
+      "check3_target": {
+        "status": "PASS",
+        "target_min": 0.0,
+        "target_max": 1.0
+      },
+      "check4_spatial_grounding": {
+        "model": "Upstream RadioWNet (2ch, unit)",
+        "status": "PASS (FULL_RF)",
+        "detail": "Encoder bottleneck RF (350 px) spans grid (256 px); explicit coordinates optional.",
+        "encoder_rf_px": 350,
+        "bottleneck_stride": 64,
+        "has_global_attention": false,
+        "has_positional_encoding": false,
+        "has_explicit_coord_or_dist": false
+      }
+    }
+  ],
+  "check5_gt_prior": {
+    "prior": "radial_unit_outdoor",
+    "status": "WARN (NONZERO_GT_VIOLATION)",
+    "val_samples_checked": 200,
+    "gt_mean_regularizer_value": 0.0013646375534881372,
+    "gt_outdoor_violation_frac": 0.1626431829831563,
+    "detail": "Ground-truth DPM violates outward radial monotonicity on 16.26% of outdoor aligned edges (mean R_rad(y_GT)=0.00136); heavy penalty weights will conflict with diffraction/NLOS targets."
+  }
+}

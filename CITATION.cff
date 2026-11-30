@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or audit suite, please cite the accompanying manuscript and the RadioMapSeer dataset."
+title: "Radio Map Preprocessing Audit"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Hanxi
+    affiliation: "College of Mechanical Engineering, China University of Petroleum-Beijing"
+    email: "AscendXixi1126@outlook.com"
+version: 2.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/Hanxi-Verse/radio-map-preprocessing-audit"
+abstract: >-
+  Controlled 95-run multi-backbone experimental framework, diagnostic suite,
+  and executable five-check pre-training audit tool (radiomap_audit) for
+  positional information, input conditioning, and prior-physics compatibility
+  in deep urban radio-map estimation on RadioMapSeer.
+keywords:
+  - radio map estimation
+  - wireless propagation
+  - geometric preprocessing
+  - positional encoding
+  - reproducibility
+  - RadioMapSeer
+  - PyTorch
+preferred-citation:
+  type: article
+  title: "Positional Information, Input Conditioning, and Prior Compatibility in Deep Radio-Map Estimation: A Controlled Multi-Backbone Study"
+  authors:
+    - family-names: Zhang
+      given-names: Hanxi
+  year: 2026

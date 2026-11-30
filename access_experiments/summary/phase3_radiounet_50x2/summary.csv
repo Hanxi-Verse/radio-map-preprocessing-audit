@@ -1,0 +1,3 @@
+backbone,cell,stage,primary,n,rmse_mean,rmse_std,mae_mean,mae_std
+upstream_radiownet_2ch,unit_zero,firstU,False,3,1.7369907282054748,0.014037312943715833,0.8269734857359318,0.009973856791969656
+upstream_radiownet_2ch,unit_zero,secondU,True,3,1.650320270654457,0.023285030766854613,0.7511106090714234,0.012791217593092688

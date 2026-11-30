@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local configuration
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets, checkpoints, archives, and full training outputs
+RadioMapSeer/
+checkpoints/
+paper_experiments/results/
+access_experiments/results/
+access_diagnostics/outputs/_*cache*/
+access_diagnostics/outputs/qualitative_cases.npz
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.zip
+
+# Generated previews and transient logs
+*_1200dpi.png
+*.log
+
+# Manuscript workspaces are maintained separately
+paper/
+paper_edited/
+paper_access/
+tmp/

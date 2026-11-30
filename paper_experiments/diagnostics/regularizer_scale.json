@@ -1,0 +1,42 @@
+{
+  "checkpoint": "checkpoints/TransRadioUNet_V3_best.pth",
+  "mse_normalized": 0.00023947987938299775,
+  "phase": "val",
+  "preprocess": "unit_correct",
+  "regularizers": {
+    "isotropic": {
+      "lambda_to_weighted_reg_over_mse": {
+        "lambda_0.001": 0.002740522449749443,
+        "lambda_0.003": 0.008221567349248329,
+        "lambda_0.01": 0.02740522449749443,
+        "lambda_0.03": 0.08221567349248328,
+        "lambda_0.1": 0.2740522449749443,
+        "lambda_0.3": 0.8221567349248329
+      },
+      "raw_mean": 0.0006562999857123941
+    },
+    "radial_raw": {
+      "lambda_to_weighted_reg_over_mse": {
+        "lambda_0.001": 1.0351173273821635e-05,
+        "lambda_0.003": 3.10535198214649e-05,
+        "lambda_0.01": 0.00010351173273821633,
+        "lambda_0.03": 0.000310535198214649,
+        "lambda_0.1": 0.0010351173273821634,
+        "lambda_0.3": 0.00310535198214649
+      },
+      "raw_mean": 2.4788977270873147e-06
+    },
+    "radial_unit_outdoor": {
+      "lambda_to_weighted_reg_over_mse": {
+        "lambda_0.001": 0.0038272649847492838,
+        "lambda_0.003": 0.011481794954247851,
+        "lambda_0.01": 0.03827264984749284,
+        "lambda_0.03": 0.11481794954247852,
+        "lambda_0.1": 0.38272649847492846,
+        "lambda_0.3": 1.148179495424785
+      },
+      "raw_mean": 0.0009165529569145292
+    }
+  },
+  "samples": 80
+}
