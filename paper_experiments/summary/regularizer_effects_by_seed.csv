@@ -1,0 +1,10 @@
+preprocess,regularizer,lambda,seed,delta_test_rmse_db_vs_zero,improvement_test_rmse_db_vs_zero
+unit_correct,radial_unit_outdoor,0.003,42,0.017608399268469688,-0.017608399268469688
+unit_correct,radial_unit_outdoor,0.003,123,-0.015312879901338672,0.015312879901338672
+unit_correct,radial_unit_outdoor,0.003,3407,-0.01697599046271292,0.01697599046271292
+unit_correct,radial_unit_outdoor,0.03,42,-0.0058973230925549736,0.0058973230925549736
+unit_correct,radial_unit_outdoor,0.03,123,-0.01225765288991143,0.01225765288991143
+unit_correct,radial_unit_outdoor,0.03,3407,-0.007361817589381259,0.007361817589381259
+unit_correct,radial_unit_outdoor,0.3,42,0.12038060122938421,-0.12038060122938421
+unit_correct,radial_unit_outdoor,0.3,123,0.1082603150174064,-0.1082603150174064
+unit_correct,radial_unit_outdoor,0.3,3407,0.10376284440205863,-0.10376284440205863

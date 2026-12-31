@@ -1,0 +1,17 @@
+Radio Map Preprocessing Audit
+Copyright (c) 2026 Hanxi Zhang
+
+This repository contains a controlled experiment framework and analysis built
+on concepts and portions of the RadioUNet implementation by Ron Levie and
+contributors:
+
+  https://github.com/RonLevie/RadioUNet
+
+The upstream RadioUNet code is distributed under the MIT License. Its original
+copyright notice is retained in LICENSE. New experiment orchestration,
+preprocessing controls, regularization diagnostics, aggregation, tests, and
+visualization code are also released under the MIT License.
+
+The RadioMapSeer dataset is not redistributed in this repository. It remains a
+separate research artifact supplied by its authors. Download instructions and
+the requested dataset citations are provided in README.md.

@@ -1,0 +1,39 @@
+{
+  "seeds": [
+    42,
+    123,
+    3407
+  ],
+  "effects": {
+    "correct_minus_zero_rmse_db": {
+      "n": 3,
+      "mean": -5.116718100365882,
+      "std": 0.02400964149329213,
+      "ci95_low": -5.176361356244236,
+      "ci95_high": -5.057074844487529
+    },
+    "zero_minus_buggy_rmse_db": {
+      "n": 3,
+      "mean": 4.53324134684323,
+      "std": 0.016955575372415026,
+      "ci95_low": 4.491121362636711,
+      "ci95_high": 4.575361331049749
+    },
+    "correct_minus_zero_mae_db": {
+      "n": 3,
+      "mean": -3.7081601746455584,
+      "std": 0.03395377128058882,
+      "ci95_low": -3.792506018338769,
+      "ci95_high": -3.6238143309523476
+    },
+    "zero_minus_buggy_mae_db": {
+      "n": 3,
+      "mean": 3.3336059569710432,
+      "std": 0.04535139312900321,
+      "ci95_low": 3.2209468510202677,
+      "ci95_high": 3.446265062921819
+    }
+  },
+  "interpretation": "Negative delta means lower error. Paired seed-level t intervals, n=3, unadjusted for multiple comparisons; not map-level uncertainty or a causal claim about attention.",
+  "checkpoint_selection": "best validation RMSE within the same 50-epoch Adam protocol; raw predictions"
+}

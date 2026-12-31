@@ -1,0 +1,2 @@
+study,cell,preprocess,regularizer,lambda,n,val_rmse_mean,val_rmse_std,test_rmse_mean,test_rmse_std,test_rmse_ci95_low,test_rmse_ci95_high,test_mae_mean,test_mae_std,test_weighted_regularizer_to_mse_mean,test_weighted_regularizer_to_mse_std
+factorial,unit_zero,unit_zero,none,0.0,3,6.533255495596684,0.016638112960888293,6.750142687038139,0.011825633425894162,6.720766185079904,6.779519188996374,4.464553904934764,0.035394360040656374,0.0,0.0

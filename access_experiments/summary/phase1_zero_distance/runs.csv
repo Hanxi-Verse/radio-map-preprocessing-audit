@@ -1,0 +1,4 @@
+study,cell,preprocess,regularizer,lambda,seed,best_epoch,val_rmse_db,val_mae_db,test_rmse_db,test_mae_db,test_weighted_regularizer_to_mse,metrics_path
+factorial,unit_zero,unit_zero,none,0.0,123,3,6.539337901451612,4.353183818340302,6.743241905479778,4.456143917218603,0.0,access_experiments/results/phase1_zero_distance/factorial/unit_zero/seed_123/metrics.json
+factorial,unit_zero,unit_zero,none,0.0,3407,3,6.5144320223268,4.396909999847412,6.743388666205842,4.503395798230412,0.0,access_experiments/results/phase1_zero_distance/factorial/unit_zero/seed_3407/metrics.json
+factorial,unit_zero,unit_zero,none,0.0,42,4,6.545996563011641,4.337911725521088,6.763797489428797,4.434121999355278,0.0,access_experiments/results/phase1_zero_distance/factorial/unit_zero/seed_42/metrics.json

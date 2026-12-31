@@ -1,0 +1,121 @@
+{
+  "contract_sha256": "fc2a4578b9c60e00db7f6d63f98e7d2488d725b4a2b862621e8a4702b5ac4b80",
+  "note": "Stages/backbones/cells remain separate; no test-based choice between firstU and secondU. Time per invocation is not total training time.",
+  "primary_stage": "secondU",
+  "runs": [
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 37,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 10921405,
+      "primary": false,
+      "seed": 42,
+      "stage": "firstU",
+      "test_mae_db": 0.8312668162162857,
+      "test_rmse_db": 1.7530480006754152,
+      "val_rmse_db": 1.7070775510326752
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 39,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 2352626,
+      "primary": true,
+      "seed": 42,
+      "stage": "secondU",
+      "test_mae_db": 0.7655810953390719,
+      "test_rmse_db": 1.6748722982129378,
+      "val_rmse_db": 1.6308937398887593
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 26,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 10921405,
+      "primary": false,
+      "seed": 123,
+      "stage": "firstU",
+      "test_mae_db": 0.8340817275372419,
+      "test_rmse_db": 1.7270465880421915,
+      "val_rmse_db": 1.6803500595900123
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 39,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 2352626,
+      "primary": true,
+      "seed": 123,
+      "stage": "secondU",
+      "test_mae_db": 0.7413123563985632,
+      "test_rmse_db": 1.6285526229332092,
+      "val_rmse_db": 1.5827902720068314
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 41,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 10921405,
+      "primary": false,
+      "seed": 3407,
+      "stage": "firstU",
+      "test_mae_db": 0.8155719134542677,
+      "test_rmse_db": 1.7308775958988178,
+      "val_rmse_db": 1.682657584220746
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "best_epoch": 41,
+      "cell": "unit_zero",
+      "epochs": 50,
+      "input_channels": 2,
+      "parameters_total": 13274031,
+      "parameters_trainable": 2352626,
+      "primary": true,
+      "seed": 3407,
+      "stage": "secondU",
+      "test_mae_db": 0.7464383754766348,
+      "test_rmse_db": 1.6475358908172244,
+      "val_rmse_db": 1.5989367371031598
+    }
+  ],
+  "summary": [
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "cell": "unit_zero",
+      "mae_mean": 0.8269734857359318,
+      "mae_std": 0.009973856791969656,
+      "n": 3,
+      "primary": false,
+      "rmse_mean": 1.7369907282054748,
+      "rmse_std": 0.014037312943715833,
+      "stage": "firstU"
+    },
+    {
+      "backbone": "upstream_radiownet_2ch",
+      "cell": "unit_zero",
+      "mae_mean": 0.7511106090714234,
+      "mae_std": 0.012791217593092688,
+      "n": 3,
+      "primary": true,
+      "rmse_mean": 1.650320270654457,
+      "rmse_std": 0.023285030766854613,
+      "stage": "secondU"
+    }
+  ]
+}

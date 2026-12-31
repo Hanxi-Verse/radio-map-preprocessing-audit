@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software or audit suite, please cite the accompanying manuscript and the RadioMapSeer dataset."
+title: "Radio Map Preprocessing Audit"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Hanxi
+    orcid: "https://orcid.org/0009-0008-9921-7037"
+    affiliation: "College of Mechanical Engineering, China University of Petroleum-Beijing, Beijing 102249, China"
+    email: "AscendXixi1126@outlook.com"
+  - family-names: Peng
+    given-names: He
+    affiliation: "College of Mechanical Engineering, China University of Petroleum-Beijing, Beijing 102249, China"
+    email: "penghe@cup.edu.cn"
+version: "2.3.0"
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/Hanxi-Verse/radio-map-preprocessing-audit"
+abstract: >-
+  Controlled 119-run multi-backbone experimental framework, diagnostic and
+  computational-efficiency suite (D1-D12), training-time and deployment-time
+  robustness evaluations, wireless coverage/outage KPI audits, and unified
+  five-check pre-training audit tool (radiomap_audit) for positional
+  conditioning, input-scaling diagnostics, and pre-training auditing in deep
+  urban radio-map estimation on RadioMapSeer.
+keywords:
+  - radio-map estimation
+  - wireless networks
+  - wireless propagation
+  - deep learning
+  - positional encoding
+  - convolutional neural networks
+  - input conditioning
+  - pre-training audit
+  - reproducibility
+  - RadioMapSeer
+preferred-citation:
+  type: article
+  title: "Positional Conditioning, Input-Scaling Diagnostics, and Pre-Training Auditing for Deep Radio-Map Estimation"
+  authors:
+    - family-names: Zhang
+      given-names: Hanxi
+      orcid: "https://orcid.org/0009-0008-9921-7037"
+    - family-names: Peng
+      given-names: He
+  year: 2027
